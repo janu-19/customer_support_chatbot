@@ -1,0 +1,61 @@
+id,question,intent,answer
+1,Hello,greeting,Hi there! How can I help you today?
+2,Hi,greeting,Hello! Welcome to our support. How can I assist you?
+3,Good morning,greeting,Good morning! What can I help you with?
+4,Good afternoon,greeting,Good afternoon! How can I support you today?
+5,Hey there,greeting,Hey! How can I help you?
+6,Greetings,greeting,Greetings! What can I do for you today?
+7,Is anyone there?,greeting,I am here! How can I help you?
+8,How do I reset my password?,password_reset,You can reset your password by clicking 'Forgot Password' on the login page.
+9,I forgot my password,password_reset,You can reset your password by clicking 'Forgot Password' on the login page.
+10,Help me reset my password,password_reset,You can reset your password using the 'Forgot Password' option.
+11,Cannot remember my password,password_reset,Please use the 'Forgot Password' button to recover your account access.
+12,Change my password,password_reset,"To change your password, go to account settings and click 'Update Password'."
+13,How can I change my password?,password_reset,You can reset your password using the Forgot Password option.
+14,Password is not working,password_reset,Try resetting your password using the 'Forgot Password' link.
+15,Where is my order?,order_status,Please provide your order ID to track your order.
+16,Track my order,order_status,You can track your order in the 'My Orders' section using your tracking number.
+17,Has my order been shipped?,order_status,Your order status can be viewed in your account under 'Order History'.
+18,When will my package arrive?,order_status,Delivery usually takes 3-5 business days. Check your tracking link for details.
+19,Order delivery date,order_status,Please check your confirmation email or 'My Orders' for the estimated delivery date.
+20,I want to check my order status,order_status,Please provide your order ID to track your order.
+21,Can I track my shipment?,order_status,"Yes, you can track it via the link sent to your registered email."
+22,Can I get a refund?,refund_policy,"Yes, refunds are possible within 30 days of purchase for unused items."
+23,What is your refund policy?,refund_policy,Our refund policy allows returns within 30 days. Items must be in original condition.
+24,How do I ask for a refund?,refund_policy,You can request a refund from the 'Returns & Refunds' section in your account.
+25,I want my money back,refund_policy,"To get your money back, please initiate a return request from your dashboard."
+26,Is it possible to return this item?,refund_policy,"Yes, returns are accepted within 30 days. Please check our refund policy page."
+27,Return my product,refund_policy,Please visit the 'Returns' page to print a shipping label and send the product back.
+28,Refund process taking too long,refund_policy,Refunds usually take 5-7 business days to reflect in your bank account.
+29,How do I cancel my order?,cancel_order,Orders can be cancelled before they are shipped. Go to 'My Orders' to cancel.
+30,Can I stop my order?,cancel_order,"Yes, you can cancel it from your account dashboard before the shipping confirmation."
+31,Cancel my purchase,cancel_order,"To cancel, please visit 'Order Status' and click 'Cancel Order' next to your item."
+32,I placed an order by mistake,cancel_order,You can easily cancel it within 1 hour of placing the order via 'My Orders'.
+33,Cancel the delivery,cancel_order,"If the order hasn't left our warehouse, you can cancel it in your account settings."
+34,Will I be charged if I cancel?,cancel_order,"No, if you cancel before shipping, no charges will be applied."
+35,Stop this transaction,cancel_order,Please cancel the order immediately from your customer portal.
+36,My payment failed,payment_issue,"If your payment failed, please try another card or use PayPal."
+37,Double charged for an order,payment_issue,Please contact our billing department with your order ID to resolve double charges.
+38,Credit card not accepted,payment_issue,"Ensure your card details are correct or contact your bank. We accept Visa, Mastercard, and Amex."
+39,Payment error,payment_issue,There might be a technical glitch. Try clearing cache or using a different browser.
+40,Why was my card declined?,payment_issue,Cards may be declined due to insufficient funds or incorrect billing addresses.
+41,Did you receive my payment?,payment_issue,Payment confirmation is sent via email immediately after a successful transaction.
+42,Is my payment secure?,payment_issue,"Yes, we use industry-standard encryption to protect your payment details."
+43,How to contact support?,contact_support,You can email us at support@example.com or call 1-800-123-4567.
+44,I need to speak to human,contact_support,Our live agents are available from 9 AM to 5 PM EST at 1-800-123-4567.
+45,Customer care number,contact_support,You can reach our customer service center at 1-800-123-4567.
+46,Email for support,contact_support,Our support email address is support@example.com.
+47,Talk to someone,contact_support,Please call 1-800-123-4567 to talk to our support representatives.
+48,Where are you located?,contact_support,"Our main office is located at 123 Support Avenue, Tech City."
+49,Help desk contact,contact_support,You can submit a ticket to our help desk via the 'Contact Us' page.
+50,Tell me about this product,product_information,Detailed product specifications can be found on the respective product page.
+51,What are the features of this item?,product_information,Please refer to the 'Features' tab on the product description page.
+52,Is this product in stock?,product_information,"Stock availability is shown on the product page. If out of stock, you can sign up for alerts."
+53,Do you have different colors?,product_information,Available color options are listed on the individual product pages.
+54,What is the material made of?,product_information,Material and care instructions are provided under the 'Specifications' section of the product.
+55,Product dimensions,product_information,Size and dimensions are fully listed in the product description.
+56,Is there a warranty?,product_information,"Yes, all our electronics come with a standard 1-year manufacturer warranty."
+57,Can this be used outdoors?,product_information,Please check the product manual online to see if it is weather-resistant.
+58,Does it require batteries?,product_information,Battery requirements are stated on the product page under 'Technical Details'.
+59,Product review,product_information,You can read customer reviews at the bottom of the product page.
+60,How to use this product?,product_information,User manuals and instructional videos are available on the product support page.

@@ -1,0 +1,6 @@
+Flask==3.0.0
+flask-cors==4.0.0
+spacy==3.7.2
+sentence-transformers>=2.3.0
+pandas==2.1.4
+torch==2.1.2
